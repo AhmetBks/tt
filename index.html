@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İSTÜN - Sosyal Sorumluluk Projeleri</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo" onclick="navigate('home')">
+                    <div class="logo-circle">
+                        <span>İSTÜN</span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">İstanbul Sağlık ve Teknoloji Üniversitesi</span>
+                        <span class="logo-subtitle">Sosyal Sorumluluk Projeleri</span>
+                    </div>
+                </a>
+
+                <nav class="nav-desktop">
+                    <a href="#" onclick="navigate('home')" class="nav-link active" data-page="home">Ana Sayfa</a>
+                    <a href="#" onclick="navigate('projects')" class="nav-link" data-page="projects">Projeler</a>
+                    <a href="#" onclick="navigate('about')" class="nav-link" data-page="about">Hakkımızda</a>
+                    <a href="#" onclick="navigate('volunteer')" class="nav-link" data-page="volunteer">Gönüllü Ol</a>
+                    <a href="#" onclick="navigate('donate')" class="nav-link" data-page="donate">Bağış Yap</a>
+                </nav>
+
+                <button class="menu-btn" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <nav class="nav-mobile" id="mobileNav">
+                <a href="#" onclick="navigate('home')" class="nav-link" data-page="home">Ana Sayfa</a>
+                <a href="#" onclick="navigate('projects')" class="nav-link" data-page="projects">Projeler</a>
+                <a href="#" onclick="navigate('about')" class="nav-link" data-page="about">Hakkımızda</a>
+                <a href="#" onclick="navigate('volunteer')" class="nav-link" data-page="volunteer">Gönüllü Ol</a>
+                <a href="#" onclick="navigate('donate')" class="nav-link" data-page="donate">Bağış Yap</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content"></main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Sosyal Sorumluluk Projeleri</h3>
+                    <p>İstanbul Sağlık ve Teknoloji Üniversitesi olarak topluma değer katmak, sürdürülebilir kalkınmaya katkıda bulunmak ve sosyal sorumluluk bilincini artırmak için çeşitli projeler yürütüyoruz.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Hızlı Bağlantılar</h3>
+                    <ul>
+                        <li><a href="https://istun.edu.tr" target="_blank">İstanbul Sağlık ve Teknoloji Üniversitesi</a></li>
+                        <li><a href="#" onclick="navigate('volunteer')">Gönüllü Ol</a></li>
+                        <li><a href="#" onclick="navigate('donate')">Bağış Yap</a></li>
+                        <li><a href="#">Etkinlikler</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>İletişim</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Cevizlibağ, Küçükçekmece, İstanbul</li>
+                        <li><i class="fas fa-phone"></i> +90 212 440 00 00</li>
+                        <li><i class="fas fa-envelope"></i> sosyalsorumluluk@istun.edu.tr</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 İstanbul Sağlık ve Teknoloji Üniversitesi. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
